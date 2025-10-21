@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+I'm Liz, an MLIS candidate at the University of California, Los Angeles. Excited for this to collect dust for the next 40 years!
 <!--
 **lizgost/lizgost** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
